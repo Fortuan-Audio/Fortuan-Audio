@@ -1,4 +1,4 @@
-<a href="https://github.com/Fortuan-Audio/Fortuan"><img src="banner.jpg" alt="Fortuan, open source music studio" width="100%"></a>
+<a href="https://github.com/Fortuan421/Fortuan"><img src="banner.jpg" alt="Fortuan, open source music studio" width="100%"></a>
 
 ## Hi, we're building Fortuan
 
@@ -6,4 +6,4 @@ Fortuan is a free, open source music studio (DAW) for Windows, Mac and Linux. Re
 
 It is still in alpha, so expect rough edges, and please tell us what breaks.
 
-**[Microsoft Store](https://apps.microsoft.com/detail/9P05V47HX6KB)** · **[Download for Windows, Mac and Linux](https://github.com/Fortuan-Audio/Fortuan/releases/latest)** · [Source code](https://github.com/Fortuan-Audio/Fortuan) · [Report a problem](https://github.com/Fortuan-Audio/Fortuan/issues)
+**[Microsoft Store](https://apps.microsoft.com/detail/9P05V47HX6KB)** · **[Download for Windows, Mac and Linux](https://github.com/Fortuan421/Fortuan/releases/latest)** · [Source code](https://github.com/Fortuan421/Fortuan) · [Report a problem](https://github.com/Fortuan421/Fortuan/issues)
